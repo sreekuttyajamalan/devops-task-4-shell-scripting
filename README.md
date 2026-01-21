@@ -1,24 +1,42 @@
-# DevOps Internship – Task 4
+# DevOps Internship – Task 4  
 ## Shell Scripting Basics
 
-### Description
-This repository contains basic shell scripting tasks completed as part of the DevOps Internship Task 4.
+### 📌 Overview
+This task focuses on learning and practicing **basic shell scripting** to automate simple DevOps-related tasks.  
+All scripts were created and executed on an **AWS EC2 Linux instance**.
 
-### Tools Used
-- Bash (Ubuntu – WSL)
-- Git
-- GitHub
-- Windows OS
+---
 
-### Files Included
-- system_info.sh  
-  Prints system information such as user, date, directory, and disk usage.
+### 🛠 Tools Used
+- AWS EC2 (Linux)
+- Bash Shell
+- MobaXterm (for connecting to EC2)
+- Git & GitHub
 
-### How to Run the Script
-1. Open Ubuntu (WSL)
-2. Navigate to the project folder
-3. Run the following commands:
+---
 
+### 📂 Tasks Completed
+- Created shell script files with proper shebang (`#!/bin/bash`)
+- Printed system information using shell commands
+- Used variables in shell scripts
+- Implemented conditionals and loops
+- Automated basic log backup tasks
+- Redirected script output to files
+- Made scripts executable and executed them on EC2
+
+---
+
+### 📁 Scripts Included
+- `system_info.sh` – Displays system and user information
+- `variables.sh` – Demonstrates use of variables
+- `check_user.sh` – Example of conditional statements
+- `loop.sh` – Demonstrates loops
+- `log_cleanup.sh` – Automates log backup
+
+---
+
+
+### ▶️ How to Run the Scripts
 ```bash
-chmod +x system_info.sh
-./system_info.sh
+chmod +x script_name.sh
+./script_name.sh
